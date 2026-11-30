@@ -1,0 +1,11 @@
+.dart_tool/
+.flutter-plugins*
+build/
+.idea/
+*.iml
+.env
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+rzp-test-key.csv
