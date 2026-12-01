@@ -23,7 +23,7 @@ A Kitchen Mate route can affect Earnalism's latency or deployment health because
 ## Implementation sequence
 
 1. Implement and test pure inventory and prediction rules in this repository. (Done.)
-2. Add a Kitchen Mate router and MongoDB repository to the Earnalism FastAPI codebase, with app-scoped authentication using the existing Google/MSG91 provider accounts. A disabled draft integration is in Earnalism PR #725; non-production deployment and live provider tests remain.
+2. Add a Kitchen Mate router and MongoDB repository to the Earnalism FastAPI codebase, with app-scoped authentication using the existing Google/MSG91 provider accounts. An opt-in ASGI wrapper and disabled start-command switch are in Earnalism PR #725; non-production deployment and live provider tests remain.
 3. Replace the Supabase prototype calls in Flutter with the versioned HTTPS API. (Done in source.) Match all supplied screens and complete device interaction tests.
 4. Configure mobile OAuth, OTP, release signing and store metadata. Build APK/AAB and iOS archive/IPA independently.
 5. Run Kitchen Mate workflow/isolation tests and Earnalism regression/canary tests; measure incremental resource use; then enable the route and submit mobile builds.
