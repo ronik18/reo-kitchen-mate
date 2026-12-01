@@ -1,7 +1,7 @@
 import unittest
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal
-from backend.domain import Observation, RecommendationStatus, StockStatus, predict, resolve_action, respond
+from backend.kitchen_mate.domain import Observation, RecommendationStatus, StockStatus, predict, resolve_action, respond
 
 class DomainTests(unittest.TestCase):
     def test_sparse_history_does_not_invent_prediction(self):

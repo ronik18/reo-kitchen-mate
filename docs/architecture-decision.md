@@ -4,7 +4,7 @@
 
 Use the **running Earnalism Railway FastAPI service** as the initial host for a versioned Kitchen Mate API (`/api/kitchen-mate/v1`). Use the **existing MongoDB Atlas cluster** with a separate `kitchen_mate` database, collections, indexes and backup/restore scope. Reuse the existing Google OAuth and MSG91 provider accounts through app-specific configuration and server-side verification. Keep the Flutter client and its release pipeline in this repository. Do not deploy Supabase or a second always-on API service for the initial release.
 
-This shares paid capacity without mixing product data. The current Supabase Flutter and SQL files in this branch are a **superseded prototype** and are not a deployable implementation of this decision.
+This shares paid capacity without mixing product data. The earlier Supabase Flutter and SQL prototype has been removed from the active source.
 
 ## Why this is the lowest fixed-cost design
 
@@ -30,4 +30,4 @@ A Kitchen Mate route can affect Earnalism's latency or deployment health because
 
 ## Release gates and known gaps
 
-No Kitchen Mate backend, mobile authentication contract, native Flutter projects, device tests or signed packages exist yet. The present branch is not production-ready. The initial recommendation policy must be confirmed: Accept records a replenishment intention, Postpone is three days, Reject marks the item dismissed, and Queue Back returns it to the active queue without asserting new stock. The PRD's shopping-list wording in the recommendation mock conflicts with its statement that this is not a shopping application; do not add a shopping-list feature without product clarification.
+A Kitchen Mate API and mobile authentication contract are implemented in source, with a disabled shared-service mount in draft Earnalism PR #725. Native Flutter projects, device tests, provisioned production secrets and signed packages do not exist yet. The present branch is not production-ready. The initial recommendation policy must be confirmed: Accept records a replenishment intention, Postpone is three days, Reject marks the item dismissed, and Queue Back returns it to the active queue without asserting new stock. The PRD's shopping-list wording in the recommendation mock conflicts with its statement that this is not a shopping application; do not add a shopping-list feature without product clarification.
