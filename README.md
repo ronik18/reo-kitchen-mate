@@ -6,7 +6,7 @@ Kitchen Mate is a Flutter household inventory application under development. The
 
 ## Current status
 
-This is a source implementation, **not a released app**. A draft Earnalism PR mounts the API router behind a disabled feature flag; it has not been merged or deployed. Its database indexes have not been installed, the mobile SDK is absent here, and no app-specific OAuth/OTP configuration or signing credentials are available. Python domain tests pass; Flutter and end-to-end tests have not run. No Kitchen Mate app is live.
+This is a source implementation, **not a released app**. A draft Earnalism PR mounts the API router behind a disabled feature flag; it has not been merged or deployed. Its database indexes have not been installed, the mobile SDK is absent here, and no app-specific OAuth/OTP configuration or signing credentials are available. Python unit/API tests pass. An isolated local MongoDB replica-set smoke test passed for inventory transactions, recommendations and household isolation (`tests/mongo_smoke.py`). Flutter and device tests have not run. No Kitchen Mate app is live.
 
 ## Integration
 
