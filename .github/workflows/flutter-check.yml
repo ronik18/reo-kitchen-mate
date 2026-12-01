@@ -1,7 +1,5 @@
 name: Flutter validation
 on:
-  push:
-    branches: [feature/kitchen-mate-foundation]
   workflow_dispatch:
 jobs:
   android:
