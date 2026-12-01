@@ -11,3 +11,11 @@ build/
 rzp-test-key.csv
 __pycache__/
 *.pyc
+android/local.properties
+android/.gradle/
+android/*.iml
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/ephemeral/
+ios/Pods/
+ios/.symlinks/

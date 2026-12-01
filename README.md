@@ -17,3 +17,5 @@ The Flutter client uses `--dart-define=KITCHEN_API_URL=https://api.theearnalism.
 The local PRD, screen mocks and field workbook remain untracked. The CSV containing a test key remains excluded from Git.
 
 The shared-service integration is [Earnalism PR #725](https://github.com/ronik18/earnalism-digital-library/pull/725). It is draft and disabled by default.
+
+The Android debug APK is available locally at `build/app/outputs/flutter-apk/app-debug.apk` (excluded from Git). Flutter analysis, tests, and the debug APK build passed in [CI run #3](https://github.com/ronik18/reo-kitchen-mate/actions/runs/46607772718). It is for installation testing only and cannot be submitted to Google Play.
