@@ -9,3 +9,5 @@ build/
 *.p12
 *.mobileprovision
 rzp-test-key.csv
+__pycache__/
+*.pyc
