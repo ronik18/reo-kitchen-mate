@@ -10,7 +10,7 @@ This is a source implementation, **not a released app**. A draft Earnalism PR mo
 
 ## Integration
 
-Mount `build_router(client)` from `backend.kitchen_mate.api` behind an explicit `KITCHEN_MATE_ENABLED` flag in Earnalism's `backend/server.py`. The existing Motor client is reused; the router selects the separate `kitchen_mate` database. Before enabling routes, run `ensure_indexes_and_catalogue(client)` once in a controlled migration against the intended environment. Set `KITCHEN_MATE_SESSION_SECRET` (random, at least 32 characters), `KITCHEN_MATE_GOOGLE_CLIENT_IDS` (comma-separated mobile OAuth audience IDs), `MSG91_AUTH_KEY`, and `KITCHEN_MATE_MSG91_TEMPLATE_ID`. Use distinct values and data for staging and production.
+Mount `build_router(client)` from `backend.kitchen_mate.api` behind an explicit `KITCHEN_MATE_ENABLED` flag in Earnalism's `backend/server.py`. The existing Motor client is reused; the router selects the separate `kitchen_mate` database. Before enabling routes, run `python -m backend.kitchen_mate.migrate` once in a controlled migration against the intended environment. Set `KITCHEN_MATE_SESSION_SECRET` (random, at least 32 characters), `KITCHEN_MATE_GOOGLE_CLIENT_IDS` (comma-separated mobile OAuth audience IDs), `MSG91_AUTH_KEY`, and `KITCHEN_MATE_MSG91_TEMPLATE_ID`. Use distinct values and data for staging and production.
 
 The Flutter client uses `--dart-define=KITCHEN_API_URL=https://api.theearnalism.com` and `--dart-define=GOOGLE_WEB_CLIENT_ID=...`. It stores its session token in OS secure storage. Before building, generate native projects with `flutter create --platforms=android,ios .`, configure Google sign-in for each platform, and validate on real devices. Release signing, APK/AAB, Xcode archive and IPA are still required.
 
