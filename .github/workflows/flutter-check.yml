@@ -17,6 +17,7 @@ jobs:
         run: |
           flutter --version
           flutter create --platforms=android,ios --org com.reoenterprise .
+          rm -f test/widget_test.dart
       - name: Resolve dependencies
         run: flutter pub get
       - name: Analyze and test
