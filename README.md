@@ -6,7 +6,7 @@ Kitchen Mate is a Flutter household inventory application under development. The
 
 ## Current status
 
-This is a source implementation, **not a released app**. A draft Earnalism PR selects the Kitchen Mate ASGI wrapper only when `KITCHEN_MATE_ENABLED=true`; the original `server.py` remains byte-for-byte unchanged. The PR has not been merged or deployed. Its database indexes have not been installed, the mobile SDK is absent here, and no app-specific OAuth/OTP configuration or signing credentials are available. Python unit/API tests pass. An isolated local MongoDB replica-set smoke test passed for inventory transactions, recommendations and household isolation (`tests/mongo_smoke.py`). Flutter and device tests have not run. No Kitchen Mate app is live.
+This is a source implementation, **not a released app**. A draft Earnalism PR adds a separate Kitchen Mate ASGI wrapper and startup script. The original `server.py` and `start_prod.sh` remain unchanged. Kitchen Mate stays disabled until Railway is configured to run `sh ./kitchen_mate/start_prod.sh` with `KITCHEN_MATE_ENABLED=true`. The PR has not been merged or deployed. Its database indexes have not been installed, the mobile SDK is absent here, and no app-specific OAuth/OTP configuration or signing credentials are available. Python unit/API tests pass. An isolated local MongoDB replica-set smoke test passed for inventory transactions, recommendations and household isolation (`tests/mongo_smoke.py`). Flutter and device tests have not run. No Kitchen Mate app is live.
 
 ## Integration
 
